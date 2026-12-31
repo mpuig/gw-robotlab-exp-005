@@ -1,0 +1,226 @@
+{
+  "metadata": {
+    "versions": {
+      "python": "3.12.11",
+      "numpy": "2.6.0",
+      "mujoco": "3.17.0",
+      "pillow": "13.0.0"
+    },
+    "source": "292c6a4bb6ffecb3f9879a95d62d751e868e472a",
+    "xml_sha256": "6f11ee89ddacf4c4106c218c25cb3a1acb393f0237f83c01f3cdfe28d08220c0",
+    "overhead": "<camera name=\"overhead\" pos=\"0 .12 .83\" xyaxes=\"1 0 0 0 1 0\" fovy=\"45\"/>"
+  },
+  "order": [
+    "S020/nominal",
+    "S020/wide",
+    "S042/nominal",
+    "S042/wide",
+    "S071/nominal",
+    "S071/wide",
+    "S072/nominal",
+    "S072/wide"
+  ],
+  "verified_states": 32008,
+  "captures_per_view": 1608,
+  "parity": {
+    "checked": 328,
+    "exact": 328,
+    "max_abs": 0,
+    "changed_pixels": 0
+  },
+  "pairs": {
+    "full": [
+      "fixed",
+      "both",
+      "both",
+      "fixed"
+    ],
+    "sampled": [
+      "fixed",
+      "both",
+      "both",
+      "fixed"
+    ],
+    "overview": [
+      "fixed",
+      "both",
+      "both",
+      "fixed"
+    ],
+    "overview_covered": [
+      "fixed",
+      "both",
+      "both",
+      "fixed"
+    ],
+    "overhead": [
+      "neither",
+      "neither",
+      "neither",
+      "neither"
+    ],
+    "overhead_covered": [
+      "neither",
+      "neither",
+      "neither",
+      "neither"
+    ]
+  },
+  "frames": {
+    "overview": {
+      "inside": 574,
+      "outside": 1034,
+      "fp": 56,
+      "fn": 0,
+      "unknown_inside": 0,
+      "unknown_outside": 0,
+      "agree": 1552
+    },
+    "overview_covered": {
+      "inside": 574,
+      "outside": 1034,
+      "fp": 24,
+      "fn": 0,
+      "unknown_inside": 28,
+      "unknown_outside": 52,
+      "agree": 1504
+    },
+    "overhead": {
+      "inside": 574,
+      "outside": 1034,
+      "fp": 0,
+      "fn": 0,
+      "unknown_inside": 574,
+      "unknown_outside": 208,
+      "agree": 826
+    },
+    "overhead_covered": {
+      "inside": 574,
+      "outside": 1034,
+      "fp": 0,
+      "fn": 0,
+      "unknown_inside": 574,
+      "unknown_outside": 228,
+      "agree": 806
+    }
+  },
+  "episodes": {
+    "sampled": {
+      "full": {
+        "misses": 2,
+        "deliveries": 6,
+        "fp": 0,
+        "fn": 0,
+        "agree": 8,
+        "delta_ms": [
+          -34,
+          -24,
+          -34,
+          -24,
+          -34,
+          -34
+        ]
+      }
+    },
+    "overview": {
+      "full": {
+        "misses": 2,
+        "deliveries": 6,
+        "fp": 0,
+        "fn": 0,
+        "agree": 8,
+        "delta_ms": [
+          -274,
+          -304,
+          -274,
+          -304,
+          -274,
+          -274
+        ]
+      },
+      "sampled": {
+        "misses": 2,
+        "deliveries": 6,
+        "fp": 0,
+        "fn": 0,
+        "agree": 8,
+        "delta_ms": [
+          -240,
+          -280,
+          -240,
+          -280,
+          -240,
+          -240
+        ]
+      }
+    },
+    "overview_covered": {
+      "full": {
+        "misses": 2,
+        "deliveries": 6,
+        "fp": 0,
+        "fn": 0,
+        "agree": 8,
+        "delta_ms": [
+          166,
+          136,
+          166,
+          136,
+          166,
+          166
+        ]
+      },
+      "sampled": {
+        "misses": 2,
+        "deliveries": 6,
+        "fp": 0,
+        "fn": 0,
+        "agree": 8,
+        "delta_ms": [
+          200,
+          160,
+          200,
+          160,
+          200,
+          200
+        ]
+      }
+    },
+    "overhead": {
+      "full": {
+        "misses": 2,
+        "deliveries": 6,
+        "fp": 0,
+        "fn": 6,
+        "agree": 2,
+        "delta_ms": []
+      },
+      "sampled": {
+        "misses": 2,
+        "deliveries": 6,
+        "fp": 0,
+        "fn": 6,
+        "agree": 2,
+        "delta_ms": []
+      }
+    },
+    "overhead_covered": {
+      "full": {
+        "misses": 2,
+        "deliveries": 6,
+        "fp": 0,
+        "fn": 6,
+        "agree": 2,
+        "delta_ms": []
+      },
+      "sampled": {
+        "misses": 2,
+        "deliveries": 6,
+        "fp": 0,
+        "fn": 6,
+        "agree": 2,
+        "delta_ms": []
+      }
+    }
+  }
+}
